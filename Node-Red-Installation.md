@@ -6,6 +6,7 @@
  `https://nodered.org/docs/platforms/windows`
 
 A windows install is generally not ideal. You should try Linux 😁 
+
 Summary: 
 
 1. Install Node.JS LTS, with default settings: `https://nodejs.org/en/`
