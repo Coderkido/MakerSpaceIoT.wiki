@@ -1,5 +1,7 @@
 # NODE-RED 
-### Node-RED is a programming tool for wiring together hardware devices, APIs and online services in new and interesting ways. 
+### Node-RED is a programming tool for wiring together hardware devices, APIs and online services in new and interesting ways.
+
+We will be using Node-Red for many of our workshops, as it is a fantastic prototyping tool and can handle a large amount of data, making it also suitable for some production applications. If you have any issues installing Node-Red on your device, our details are in the Readme.md, [contact us!](https://github.com/Coderkido/MakerSpaceIoT)
 
 
 ## Windows Installation (With Build Tools):
