@@ -1,8 +1,7 @@
 # NODE-RED 
-### Node-RED is a programming tool for wiring together hardware devices, APIs and online services in new and interesting ways.
+_Node-RED is a programming tool for wiring together hardware devices, APIs and online services in new and interesting ways._
 
 We will be using Node-Red for many of our workshops, as it is a fantastic prototyping tool and can handle a large amount of data, making it also suitable for some production applications. If you have any issues installing Node-Red on your device, our details are in the Readme.md, [contact us!](https://github.com/Coderkido/MakerSpaceIoT)
-
 
 ## Windows Installation (With Build Tools):
  `https://nodered.org/docs/platforms/windows`
@@ -26,4 +25,8 @@ Summary:
 2. Confirm you have at least Node version 8 `node -v` 
 3. Run, `sudo npm install -g --unsafe-perm node-red` 
 4. Test Installation, run `node-red`, then in your favorite browser navigate to `localhost:1880`
+
+## Additional Flows you need to install:
+
+Read: `https://nodered.org/docs/getting-started/adding-nodes` 
 
