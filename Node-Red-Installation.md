@@ -15,7 +15,7 @@ Summary:
 2. Confirm you have at least Node version 8 `node -v` 
 3. In Administrative Command Prompt, run `npm install -g --unsafe-perm node-red`
 4. In Administrative Command Prompt, run `npm install --global --production --add-python-to-path windows-build-tools` (This may take some time to install due to Visual Studio Build Tools) 
-5. Test Installation, In Administrative Command Prompt, run `node-red`
+5. Test Installation, In Administrative Command Prompt, run `node-red`, accept any Windows Firewall pop-ups, then in your favorite browser navigate to `localhost:1880`
 
 ## Linux/Mac Installation:
  `https://nodered.org/docs/getting-started/installation`
@@ -25,5 +25,5 @@ Summary:
 1. Install Node.JS LTS, `https://nodejs.org/en/download/package-manager/`
 2. Confirm you have at least Node version 8 `node -v` 
 3. Run, `sudo npm install -g --unsafe-perm node-red` 
-4. Test Installation, run `node-red` 
+4. Test Installation, run `node-red`, then in your favorite browser navigate to `localhost:1880`
 
