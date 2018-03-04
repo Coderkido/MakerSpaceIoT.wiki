@@ -1,5 +1,3 @@
-Welcome to the MakerSpaceIoT Wiki!
-
 Here you will find all the instructions needed to complete the projects for the MakerSpaceIoT Workshops. 
 
 # Pre-Requisites: 
