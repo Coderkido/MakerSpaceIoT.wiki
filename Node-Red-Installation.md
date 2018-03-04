@@ -22,5 +22,6 @@ Summary:
 
 1. Install Node.JS LTS, `https://nodejs.org/en/download/package-manager/`
 2. Confirm you have at least Node version 8 `node -v` 
-3. Test Installation, run `node-red` 
+3. Run, `sudo npm install -g --unsafe-perm node-red` 
+4. Test Installation, run `node-red` 
 
