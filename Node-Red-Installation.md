@@ -11,7 +11,7 @@ A windows install is generally not ideal. You should try Linux 😁
 Summary: 
 
 1. Install Node.JS LTS, with default settings: `https://nodejs.org/en/`
-2. Confirm you have at least Node version 8 `node -v` 
+2. Confirm you have at least Node version 8: In CMD Prompt type `node -v` 
 3. In Administrative Command Prompt, run `npm install -g --unsafe-perm node-red`
 4. **(Do not do during Workshop, best to do later)** In Administrative Command Prompt, run `npm install --global --production --add-python-to-path windows-build-tools` (This may take some time to install due to Visual Studio Build Tools) 
 5. Test Installation, In Administrative Command Prompt, run `node-red`, accept any Windows Firewall pop-ups, then in your favorite browser navigate to `localhost:1880`
